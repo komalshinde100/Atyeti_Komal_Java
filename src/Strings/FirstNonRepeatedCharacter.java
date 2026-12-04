@@ -13,7 +13,6 @@ public class FirstNonRepeatedCharacter {
                 if(s1.charAt(i)==s1.charAt(j)){
                     count++;
                 }
-
             }
             if(count==1){
                 System.out.println(s1.charAt(i));

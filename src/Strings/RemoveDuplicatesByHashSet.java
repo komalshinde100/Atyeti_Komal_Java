@@ -21,3 +21,8 @@ public class RemoveDuplicatesByHashSet {
         System.out.println(result);
     }
 }
+
+
+//A HashMap does not create a second entry when the
+// same key is added again.
+// It updates the existing value.

@@ -19,7 +19,6 @@ public class StringCompression {
                 count = 1;
             }
         }
-
         result = result + s.charAt(s.length() - 1) + count;
 
         System.out.println(result);
