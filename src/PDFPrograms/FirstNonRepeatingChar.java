@@ -1,0 +1,28 @@
+package PDFPrograms;
+
+import java.util.LinkedHashMap;
+import java.util.Map;
+
+public class FirstNonRepeatingChar {
+    public static void main(String[] args) {
+
+        String str = "swiss";
+
+        LinkedHashMap<Character, Integer> map = new LinkedHashMap<>();
+
+        for (int i = 0; i < str.length(); i++) {
+
+            char ch = str.charAt(i);
+
+            map.put(ch, map.getOrDefault(ch, 0) + 1);
+        }
+
+        for (Map.Entry<Character, Integer> entry : map.entrySet()) {
+
+            if (entry.getValue() == 1) {
+                System.out.println("First non-repeating character: " + entry.getKey());
+                break;
+            }
+        }
+    }
+}
